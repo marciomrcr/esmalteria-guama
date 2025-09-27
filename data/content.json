@@ -1,0 +1,133 @@
+{
+  "hero": {
+    "slides": [
+      {
+        "id": 1,
+        "image": {
+          "desktop": "/hero/slide1.jpg",
+          "mobile": "/hero/slide1-mobile.jpg"
+        },
+        "title": "Astronauta",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 2,
+        "image": {
+          "desktop": "/hero/slide2.jpg",
+          "mobile": "/hero/slide2-mobile.jpg"
+        },
+        "title": "Batizado",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 3,
+        "image": {
+          "desktop": "/hero/slide3.jpg",
+          "mobile": "/hero/slide3-mobile.jpg"
+        },
+        "title": "A Bela e a Fera",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 4,
+        "image": {
+          "desktop": "/hero/slide4.jpg",
+          "mobile": "/hero/slide4-mobile.jpg"
+        },
+        "title": "Fazendinha",
+        "subtitle": "",
+        "descricao": ""
+      }
+    ]
+  },
+  "produtos": [
+    {
+      "id": 1,
+      "name": "Esmalte - Risqué - Coleção Bridgerton",
+      "descricao": "",
+      "image": "/produtos/slide1.webp",
+      "categoria": "Decoração"
+    },
+    {
+      "id": 2,
+      "name": "Locação de Make Up",
+      "descricao": "",
+      "image": "/produtos/imagem2.jpg",
+      "categoria": "Make Up"
+    },
+    {
+      "id": 3,
+      "name": "Locação de Massagem",
+      "descricao": "",
+      "image": "/produtos/imagem3.jpg",
+      "categoria": "Massagem"
+    },
+    {
+      "id": 4,
+      "name": "Locação de Hair Style",
+      "descricao": "",
+      "image": "/produtos/imagem4.jpg",
+      "categoria": "Hair Style"
+    },
+    {
+      "id": 5,
+      "name": "Esmalte Risque Tons Nudes Rosa Cremoso Hipoalergenico",
+      "descricao": "",
+      "image": "/produtos/imagem5.jpg",
+      "categoria": "Skincare"
+    },
+    {
+      "id": 6,
+      "name": "Impala Kit 2 Esmaltes 1 Top Coat 1",
+      "descricao": "",
+      "image": "/produtos/imagem6.webp",
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 7,
+      "name": "Esmalte Colorama Solte Suas Cores 8ml",
+      "descricao": "",
+      "image": "/produtos/imagem7.webp",
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 8,
+      "name": "Esmalte Impala A Cor Da Sua Moda 7,5ml",
+      "descricao": "",
+      "image": "/produtos/imagem8.webp",
+      "categoria": "Acessórios"
+    }
+  ],
+  "socials": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/mtsvivianmakeup",
+      "icon": "instagram",
+      "followers": "15.2K"
+    }
+  ],
+  "contacts": {
+    "whatsapp": {
+      "number": "+5591982459071",
+      "message": "Olá! Gostaria de agendar um horário no Esmalteria Guamá."
+    },
+    "phone": {
+      "number": "+5591982459071",
+      "display": "(91) 982459071"
+    },
+    "address": {
+      "street": "Rua Barão de Igarapé Miri, 977",
+      "neighborhood": "Guamá",
+      "city": "Belém",
+      "state": "PA",
+      "zipcode": "66075-748"
+    },
+    "cultos": {
+      "quarta": "19:30",
+      "domingo": "09:00 e as 19:30"
+    }
+  }
+}
